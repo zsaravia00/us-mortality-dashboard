@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Infant Mortality Dashboard</title>
+  <meta name="description" content="Visualizing infant mortality rates in the United States from the World Bank Open Data API." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>US Infant Mortality Rate</h1>
+    <p class="subtitle">
+      Deaths per 1,000 live births under age 1, United States.
+      Source: <a href="https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=US" target="_blank" rel="noopener">World Bank Open Data</a>
+      (indicator <code>SP.DYN.IMRT.IN</code>).
+    </p>
+  </header>
+
+  <main>
+    <section class="kpis" id="kpis" aria-label="Key statistics"></section>
+
+    <section class="card">
+      <h2>Trend over time</h2>
+      <div class="chart-wrap">
+        <canvas id="trendChart" aria-label="US infant mortality rate over time"></canvas>
+      </div>
+      <p class="hint" id="trendHint">Loading data from the World Bank API&hellip;</p>
+    </section>
+
+    <section class="card">
+      <h2>Decade-over-decade change</h2>
+      <div class="chart-wrap">
+        <canvas id="decadeChart" aria-label="Average infant mortality rate by decade"></canvas>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Yearly data</h2>
+      <div class="table-wrap">
+        <table id="dataTable">
+          <thead>
+            <tr><th scope="col">Year</th><th scope="col">Rate (per 1,000 live births)</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Data fetched live from the World Bank Open Data API. This site is open source &mdash;
+      <a href="https://github.com/zsaravia00/us-mortality-dashboard" target="_blank" rel="noopener">view on GitHub</a>.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
