@@ -82,7 +82,7 @@ function renderTrendChart(rows) {
       maintainAspectRatio: false,
       interaction: { mode: "index", intersect: false },
       plugins: {
-        legend: { labels: { color: "#e2e8f0" } },
+        legend: { labels: { color: "#000000" } },
         tooltip: {
           callbacks: {
             label: (ctx) => ` ${ctx.parsed.y.toFixed(1)} per 1,000 live births`,
@@ -91,13 +91,13 @@ function renderTrendChart(rows) {
       },
       scales: {
         x: {
-          ticks: { color: "#94a3b8", maxRotation: 0, autoSkip: true },
-          grid: { color: "rgba(148,163,184,0.1)" },
+          ticks: { color: "#475569", maxRotation: 0, autoSkip: true },
+          grid: { color: "rgba(71,85,105,0.15)" },
         },
         y: {
-          ticks: { color: "#94a3b8" },
-          grid: { color: "rgba(148,163,184,0.1)" },
-          title: { display: true, text: "Per 1,000 live births", color: "#94a3b8" },
+          ticks: { color: "#475569" },
+          grid: { color: "rgba(71,85,105,0.15)" },
+          title: { display: true, text: "Per 1,000 live births", color: "#475569" },
         },
       },
     },
@@ -136,7 +136,7 @@ function renderDecadeChart(rows) {
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
-        legend: { labels: { color: "#e2e8f0" } },
+        legend: { labels: { color: "#000000" } },
         tooltip: {
           callbacks: {
             label: (ctx) => ` ${ctx.parsed.y.toFixed(1)} per 1,000 live births (avg)`,
@@ -144,11 +144,11 @@ function renderDecadeChart(rows) {
         },
       },
       scales: {
-        x: { ticks: { color: "#94a3b8" }, grid: { color: "rgba(148,163,184,0.1)" } },
+        x: { ticks: { color: "#475569" }, grid: { color: "rgba(71,85,105,0.15)" } },
         y: {
-          ticks: { color: "#94a3b8" },
-          grid: { color: "rgba(148,163,184,0.1)" },
-          title: { display: true, text: "Per 1,000 live births", color: "#94a3b8" },
+          ticks: { color: "#475569" },
+          grid: { color: "rgba(71,85,105,0.15)" },
+          title: { display: true, text: "Per 1,000 live births", color: "#475569" },
         },
       },
     },
